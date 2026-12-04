@@ -9,7 +9,8 @@
 
 ### Enhancement 2
 - Description
-- Links
+- [Original Code]([url](https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Algorithms%20and%20Data%20Structure%20Enhancement/CS%20320%20Project%20(Original%20Artifact)))
+- [Enhancement 2]([url](https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Algorithms%20and%20Data%20Structure%20Enhancement/CS%20320%20Project%20(Enhancement%20Artifact%202)))
 
 ### Enhancement 3
 - Description
