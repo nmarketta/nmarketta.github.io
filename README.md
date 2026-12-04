@@ -1,8 +1,7 @@
 # CS 499 ePortfolio
 
 ## Code Review
-- Link
-
+- CS 499 Code Review
 ## Code Enhancements
 ### Enhancement 1
 - Description
