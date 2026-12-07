@@ -1,6 +1,4 @@
-# CS 499 ePortfolio
-
-## Professional Self-Assessment 
+## Introduction and Self-Assessment
 - Body
 
 ## Code Review
@@ -13,6 +11,7 @@
 <p>&emsp;Through this enhancement, I was able to meet the course outcome of designing and evaluating computing solutions for a given problem.  I used best practices and Java coding standards to solve logical problems and implemented them to make the code more maintainable for future use and easier to look through.  I also achieved the outcome of demonstrating an ability t use the techniques, skills, and tools necessary to reach computing solutions.  This was done by creating new tests that will further prove that the functions and methods work as they should and fail when they are expected to.  I also made sure to stick to the business requirements while implementing my enhancements to show I can deliver value while accomplishing industry-specific goals.  Finally, I achieved the outcome of a security mindset by paying closer attention to input validation and error handling, as well as critically thinking about each test case that I could. </p>
 <p>&emsp;As I worked through my enhancement, I learned how to better think about different tests, come up with useful methods to use in the tests, and to better keep my code spaced so that it could look more uniform.  The main challenge I faced was the tests, as it took me quite a long time to write them up, look through my code to think of more, and clean up my previous mixture of JUnit 4 tests.  I am curious how they turned out and wonder if there is a better way to implement what I have or if I have added too much. </p>
 
+#### Artifact Links
 - [Original Code](<https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Software%20Design%20and%20Engineering%20Enhancement/CS%20320%20Project%20(Original%20Artifact)>)
 - [Enhancement 1](<https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Software%20Design%20and%20Engineering%20Enhancement/CS%20320%20Project%20(Enhancement%20Artifact%201)>)
 
@@ -23,6 +22,7 @@
 <p>&emsp;For this enhancement, I was able to meet the outcome of evaluating computing solutions to solve a given problem using algorithmic principles and best practices.  I did this by creating methods to replace repetitive code and by analyzing data structures and determining which would work better in the long run.  I also met the outcome of demonstrating my ability to use different techniques, skill, and tools in computing practices by creating new JUnit tests, using built-in java tools like the comparator to work on a sorting function, and utilizing the unique features of a hash map to make certain functions simpler.</p>
 <p>&emsp;While working through this milestone, I learned how to make a sorting function with an array list using the data from a hash map.  It also made me think about what the best way to sort would be for each service.  For tasks, I used the task names to sort alphabetically, but I think adding another attribute, such as priority level, would be helpful for sorting instead.   The only challenge I faced here was changing each structure to hash maps which wasn’t as bad as I thought it might be.  Luckily, all of my tests still worked with the new data structures so that made this much easier to finish up.</p>
 
+#### Artifact Links
 - [Original Code](<https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Algorithms%20and%20Data%20Structure%20Enhancement/CS%20320%20Project%20(Original%20Artifact)>)
 - [Enhancement 2](<https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Algorithms%20and%20Data%20Structure%20Enhancement/CS%20320%20Project%20(Enhancement%20Artifact%202)>)
 
@@ -32,5 +32,6 @@
 <p>&emsp;As for the outcomes I planned to achieve, I believe I was able to reach them.  I solved given problems using computer science practices and standards by using best practices to clean up unnecessary comments and making my code more maintainable by keeping the logic easy to follow.  I also demonstrated my ability to use tools, techniques and skills in computing practices by using useful exception handling, PyMongoError for database-specific errors, keeping interactivity between Python, Pymongo and Jupyter Notebook, and creating tests using pytest.  Finally, I managed to demonstrate a security mindset by replacing hardcoded credentials with environment variables that can be accessed by a dotenv file. </p> 
 <p>&emsp;As I was working through my enhancements, I had to learn about new ways to access credentials without hardcoding them.  This led me to using the environment variables, which keeps them safely out of the source code.  Another thing I learned was how to use pytest to create tests.  Luckily, this wasn’t that difficult to get used to since I have been working on JUnit tests for my other two enhancements.  The main challenge I faced here was not being able to use the original workspace and files that the project needs to run.  Because of that, it was not easy to test the code.  For the CRUD file, I decided to use pytest so that I could at least check my methods and make sure they handled different situations as I expected. </p>
 
+#### Artifact Links
 - Original Code
 - Enhancement 3
