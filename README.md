@@ -33,5 +33,5 @@
 <p>&emsp;As I was working through my enhancements, I had to learn about new ways to access credentials without hardcoding them.  This led me to using the environment variables, which keeps them safely out of the source code.  Another thing I learned was how to use pytest to create tests.  Luckily, this wasn’t that difficult to get used to since I have been working on JUnit tests for my other two enhancements.  The main challenge I faced here was not being able to use the original workspace and files that the project needs to run.  Because of that, it was not easy to test the code.  For the CRUD file, I decided to use pytest so that I could at least check my methods and make sure they handled different situations as I expected. </p>
 
 #### Artifact Links
-- [Original Code](<(https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Databases%20Enhancement/CS-340%20Project%20Two)>)
-- [Enhancement 3](<(https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Databases%20Enhancement/CS%20340%20Project%20(Enhancement%20Three)>)
+- [Original Code](<https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Databases%20Enhancement/CS-340%20Project%20Two)>)
+- [Enhancement 3](<https://github.com/nmarketta/CS-499-Capstone/tree/main/Artifacts/Databases%20Enhancement/CS%20340%20Project%20(Enhancement%20Three)>)
